@@ -5,17 +5,17 @@
   "source_terms_url": "https://carbonmapper.org/terms",
   "scope": "Geographic Israel-region bounding box 34.1–36.0 E, 29.4–33.5 N, including neighboring territories. Not an administrative boundary.",
   "status": "ok",
-  "last_attempt_at": "2026-12-19T10:54:14Z",
-  "last_success_at": "2026-12-19T10:54:14Z",
+  "last_attempt_at": "2026-12-20T10:57:47Z",
+  "last_success_at": "2026-12-20T10:57:47Z",
   "source_error": null,
   "observation_window_days": 45,
   "backfill_complete": true,
   "minimum_display_rate_kg_h": 300,
   "last_scan_observations": 0,
-  "last_scan_api_records": 2,
+  "last_scan_api_records": 1,
   "last_scan_metadata": {
     "gas_counts": {
-      "CH4": 2,
+      "CH4": 1,
       "CO2": 0,
       "None": 0
     },
@@ -24,20 +24,20 @@
       "good": 0,
       "questionable": 0,
       "bad": 0,
-      "None": 2
+      "None": 1
     },
     "quality_values": {
       "good": 0,
       "questionable": 0,
       "bad": 0,
-      "None": 2
+      "None": 1
     },
     "mission_phases": {
-      "first_light": 2,
+      "first_light": 1,
       "production": 0,
       "None": 0
     },
-    "inside_bbox": 2
+    "inside_bbox": 1
   },
   "new_ids_since_previous_success": 0,
   "first_baseline": false,
